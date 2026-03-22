@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart AI Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Smart AI Task Manager</h2>
+
+    <input id="taskInput" placeholder="Enter your task">
+    <br><br>
+    <input id="taskDate" type="date" placeholder="Select date">
+    <br><br>
+
+    <button onclick="addTask()">Add Task</button>
+    <button onclick="getAI()">AI Suggestion</button>
+
+    <ul id="taskList"></ul>
+
+    <div id="aiOutput" style="margin-top:15px; white-space: pre-line; color:green;"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
